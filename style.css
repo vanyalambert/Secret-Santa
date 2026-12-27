@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee5d7;
+    font-family: Georgia, serif;
+    color: #36513c;
+    padding: 20px;
+}
+
+.card-container {
+    background: #faf5eb;
+    width: 100%;
+    max-width: 500px;
+    min-height: 650px;
+    padding: 55px 25px;
+    text-align: center;
+    border: 1px solid #dfcfb8;
+    box-shadow: 0 15px 40px #6b49301a;
+    border-radius: 5px;
+}
+
+.top-label {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a34d43;
+}
+
+.decorations {
+    margin-top: 30px;
+    color: #b68b50;
+    font-size: 22px;
+}
+
+h1 {
+    font-size: 42px;
+    line-height: 1.25;
+    margin: 20px 0;
+    color: #36513c;
+    font-weight: normal;
+}
+
+.subtitle {
+    color: #876e5c;
+    font-size: 15px;
+    margin-bottom: 45px;
+}
+
+.envelope {
+    position: relative;
+    width: 220px;
+    height: 145px;
+    margin: 0 auto 35px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #c98b76;
+}
+
+.letter {
+    position: absolute;
+    width: 190px;
+    height: 120px;
+    background: #fffaf0;
+    left: 15px;
+    top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #a34d43;
+    font-style: italic;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #d9a08a;
+    clip-path: polygon(0 0, 50% 65%, 100% 0, 100% 100%, 0 100%);
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #bb7867;
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+}
+
+.seal {
+    position: absolute;
+    top: 70px;
+    left: 95px;
+    color: #fff2dc;
+    font-size: 25px;
+    z-index: 2;
+}
+
+button {
+    background: #36513c;
+    color: #fffaf0;
+    border: none;
+    padding: 14px 30px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+button:hover {
+    background: #a34d43;
+}
+
+.signature {
+    margin-top: 35px;
+    color: #a34d43;
+    font-style: italic;
+    font-size: 14px;
+}
